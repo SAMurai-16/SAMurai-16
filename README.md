@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0d0208&height=140&section=header&text=SAMYAK.exe&fontSize=56&fontColor=00ff41&animation=twinkling&fontAlignY=55" width="100%" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3500&pause=900&color=00FF41&background=0D020800&center=true&vCenter=true&width=700&lines=%3E+wake+up%2C+samyak...;%3E+the+matrix+has+you;%3E+loading+OpenTelemetry+member...;%3E+building+agents+that+can%27t+hide;%3E+press+START+to+continue_" />
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3500&pause=900&color=00FF41&background=0D020800&center=true&vCenter=true&width=700&lines=%3E+wake+up%2C+samyak...;%3E+press+START+to+continue_" />
 </p>
 
 <img align="right" src="assets/anime.gif" width="230" />
